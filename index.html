@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quero Pizza Delivery — Parnamirim/RN | Inauguração 04/01</title>
+<meta name="description" content="Quero Pizza Delivery em Parnamirim/RN. Inauguração segunda, 04 de janeiro, a partir das 19h. Pizza grande 35cm a partir de R$ 36,99. Peça pelo WhatsApp (84) 99650-8397.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--cream:#fff7ec;--paper:#fffdf8;--tomato:#d93a22;--tomato2:#b92a14;--amber:#f5a623;--basil:#2e7d4f;--ink:#33160c;--muted:#7a5a4a;--line:#f3ddc4}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{position:relative;overflow:hidden;padding:64px 0}
+section::before,section::after{content:"";position:absolute;width:560px;height:560px;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
+section::before{top:-280px;left:-200px;background:radial-gradient(circle,#ffb03a,transparent 65%)}
+section::after{bottom:-300px;right:-200px;background:radial-gradient(circle,#ff7a4d,transparent 65%)}
+section.alt::before{background:radial-gradient(circle,#8fd0a5,transparent 65%)}
+section.alt::after{background:radial-gradient(circle,#ffc46b,transparent 65%)}
+section .wrap{position:relative;z-index:1}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.12;letter-spacing:-.5px}
+h2 .hl{color:var(--tomato)}
+.kicker{display:inline-block;background:#ffe9d2;color:var(--tomato2);font-weight:800;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:14px}
+.sub{color:var(--muted);font-size:17px;max-width:640px;margin-top:10px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,253,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:50px;height:50px;border-radius:16px;background:linear-gradient(140deg,var(--tomato),var(--amber));display:grid;place-items:center;font-size:27px;box-shadow:0 8px 20px rgba(217,58,34,.35)}
+.logo b{font-size:20px;line-height:1.05;display:block}
+.logo small{color:var(--tomato);font-weight:800;letter-spacing:2.5px;font-size:11px;text-transform:uppercase}
+nav{display:flex;gap:26px;font-weight:600;font-size:15px}
+nav a:hover{color:var(--tomato)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--tomato),#ef5a24);color:#fff;font-weight:800;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;font-size:16px;box-shadow:0 10px 24px rgba(217,58,34,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.green{background:linear-gradient(135deg,#25a85c,#128c4a);box-shadow:0 10px 24px rgba(18,140,74,.35)}
+.btn.ghost{background:#fff;color:var(--tomato2);border:2px solid #ffd9bd;box-shadow:none}
+.btn.small{padding:10px 20px;font-size:14px}
+/* hero */
+.hero{padding:56px 0 70px;background:linear-gradient(180deg,#fff3df,var(--cream))}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#ffd9a8;font-weight:800;padding:9px 16px;border-radius:999px;font-size:14px;margin-bottom:18px}
+.badge .dot{width:9px;height:9px;border-radius:50%;background:var(--amber);animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-1.5px}
+h1 .hl{color:var(--tomato)}
+h1 .amber{color:var(--amber)}
+.lead{font-size:19px;color:var(--muted);margin:18px 0 8px;max-width:540px}
+.price-line{display:flex;align-items:baseline;gap:12px;margin:18px 0 24px;flex-wrap:wrap}
+.price-line .from{font-weight:700;color:var(--muted)}
+.price-line .price{font-size:52px;font-weight:900;color:var(--tomato);letter-spacing:-1px}
+.price-line .size{background:#e7f4ec;color:var(--basil);font-weight:800;padding:6px 13px;border-radius:999px;font-size:14px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.hero-facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-weight:700;font-size:14px;display:flex;gap:8px;align-items:center}
+.fact span{color:var(--muted);font-weight:600}
+.pizza-stage{position:relative;display:grid;place-items:center}
+.pizza{width:min(480px,88vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 50% 50%,#ffd98a 0 58%,#f2b04e 59% 72%,#d98a2b 73% 82%,#b96a1c 83% 100%);box-shadow:0 40px 70px rgba(160,80,10,.4),inset 0 0 0 14px #c97b24,inset 0 0 60px rgba(180,90,0,.45);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pizza::before{content:"";position:absolute;inset:9%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9b0,#ffcf6e 55%,#f7b84a);box-shadow:inset 0 0 40px rgba(200,110,0,.5)}
+.pep{position:absolute;width:15%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 38% 35%,#e8553a,#b92a14 70%);box-shadow:inset 0 0 0 4px rgba(120,20,5,.55),0 3px 6px rgba(0,0,0,.25);z-index:2}
+.basil-leaf{position:absolute;width:7%;height:11%;background:linear-gradient(140deg,#3fae6a,#1f6b3e);border-radius:100% 4px 100% 4px;z-index:2;box-shadow:0 2px 5px rgba(0,0,0,.2)}
+.cheese{position:absolute;border-radius:50%;background:rgba(255,240,190,.75);z-index:1}
+.steam{position:absolute;top:-8px;font-size:30px;opacity:.7;animation:rise 2.6s ease-in-out infinite}
+@keyframes rise{0%,100%{transform:translateY(0);opacity:.45}50%{transform:translateY(-12px);opacity:.85}}
+/* strip */
+.strip{background:linear-gradient(90deg,var(--tomato2),var(--tomato) 45%,#ef7a24);color:#fff;padding:20px 0}
+.strip .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-weight:800;font-size:16px}
+.strip small{display:block;font-weight:600;opacity:.85;font-size:13px}
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:36px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 14px 34px rgba(160,80,10,.09)}
+.card .ico{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:29px;margin-bottom:16px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--muted)}
+/* menu */
+.menu-list{margin-top:34px;background:var(--paper);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 18px 40px rgba(160,80,10,.1)}
+.menu-head{background:linear-gradient(90deg,#fff0da,#ffe3c2);padding:20px 28px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.menu-head b{font-size:20px}
+.menu-head span{color:var(--tomato2);font-weight:800}
+.item{display:flex;align-items:center;gap:18px;padding:20px 28px;border-top:1px dashed var(--line)}
+.item .thumb{width:64px;height:64px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:32px;background:radial-gradient(circle at 40% 35%,#ffe2a3,#f5b84d);box-shadow:inset 0 0 0 6px #d98a2b}
+.item .info{flex:1}
+.item h3{font-size:18px}
+.item p{color:var(--muted);font-size:14.5px}
+.item .tag{display:inline-block;background:#e7f4ec;color:var(--basil);font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;margin-top:5px}
+.item .tag.hot{background:#ffe9d2;color:var(--tomato2)}
+.item .pr{text-align:right;flex:none}
+.item .pr small{display:block;color:var(--muted);font-weight:700}
+.item .pr b{font-size:26px;color:var(--tomato)}
+.qty{display:flex;align-items:center;gap:10px;margin-top:6px;justify-content:flex-end}
+.qty button{width:34px;height:34px;border-radius:50%;border:2px solid #ffd9bd;background:#fff;font-size:18px;font-weight:900;color:var(--tomato);cursor:pointer}
+.qty b{font-size:17px;min-width:18px;text-align:center}
+.note{margin-top:16px;color:var(--muted);font-size:14.5px;background:#fff8ec;border:1px dashed #f0cf9e;border-radius:14px;padding:14px 18px}
+/* steps */
+.step-num{font-size:52px;font-weight:900;color:#ffd9a8;line-height:1}
+/* form */
+.order-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start;margin-top:10px}
+form{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:30px;box-shadow:0 18px 40px rgba(160,80,10,.12)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:800;font-size:14px;margin:0 0 7px}
+.field{margin-bottom:17px}
+input,select,textarea{width:100%;padding:14px 16px;border:2px solid #f0ddc6;border-radius:14px;font-size:16px;font-family:inherit;background:#fffdf8;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--amber)}
+textarea{resize:vertical;min-height:86px}
+.summary{background:#fff3df;border-radius:16px;padding:16px 18px;margin-bottom:18px;font-weight:700;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.summary b{color:var(--tomato);font-size:20px}
+form .btn{width:100%;justify-content:center;font-size:18px;padding:17px}
+.form-note{text-align:center;color:var(--muted);font-size:13.5px;margin-top:12px}
+.big-info{display:grid;gap:16px;margin-top:26px}
+.big-info .row{display:flex;gap:16px;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:20px 22px;align-items:center}
+.big-info .ico{font-size:30px}
+.big-info b{display:block;font-size:17px}
+.big-info span{color:var(--muted)}
+/* faq */
+details{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-top:14px}
+summary{font-weight:800;font-size:17px;cursor:pointer}
+details p{color:var(--muted);margin-top:9px}
+/* footer */
+footer{background:var(--ink);color:#f7e3d3;padding:54px 0 34px;position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;top:-300px;right:-160px;background:radial-gradient(circle,rgba(245,166,35,.4),transparent 65%);filter:blur(60px)}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;position:relative;z-index:1}
+footer h4{color:#fff;margin-bottom:12px;font-size:17px}
+footer a{display:block;padding:4px 0;color:#f7e3d3}
+footer a:hover{color:var(--amber)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:34px;padding-top:20px;font-size:13.5px;opacity:.8;position:relative;z-index:1}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;background:linear-gradient(135deg,#25a85c,#128c4a);color:#fff;font-weight:900;padding:15px 22px;border-radius:999px;box-shadow:0 14px 30px rgba(18,140,74,.45);display:flex;gap:9px;align-items:center;font-size:16px}
+.cart-bar{position:fixed;left:50%;transform:translate(-50%,140%);bottom:20px;z-index:61;background:var(--ink);color:#fff;border-radius:999px;padding:13px 22px;font-weight:800;box-shadow:0 16px 34px rgba(0,0,0,.35);transition:transform .3s;display:flex;gap:16px;align-items:center}
+.cart-bar.show{transform:translate(-50%,0)}
+.cart-bar b{color:var(--amber)}
+.cart-bar a{color:#7fe3a8}
+@media(max-width:900px){nav{display:none}.hero-grid,.order-grid{grid-template-columns:1fr}.grid3,.grid2{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}.frow{grid-template-columns:1fr}.item{flex-wrap:wrap}.wa-float{padding:13px 17px;font-size:14px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#inicio"><span class="mark">🍕</span><span><b>Quero Pizza</b><small>Delivery · Parnamirim</small></span></a>
+    <nav><a href="#cardapio">Cardápio</a><a href="#como-pedir">Como pedir</a><a href="#pedido">Fazer pedido</a><a href="#duvidas">Dúvidas</a></nav>
+    <a class="btn small green" href="https://wa.me/5584996508397?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Quero%20Pizza%20Delivery." target="_blank" rel="noopener">💬 Pedir no WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge"><span class="dot"></span> INAUGURAÇÃO · SEGUNDA, 04 DE JANEIRO · A PARTIR DAS 19H</span>
+      <h1>Algo delicioso<br>está chegando<br>em <span class="hl">Parnamirim</span><span class="amber">.</span></h1>
+      <p class="lead">A <strong>Quero Pizza Delivery</strong> abre as portas no dia <strong>04 de janeiro</strong> com pizza grande, massa caprichada e pedido direto pelo WhatsApp, sem complicação.</p>
+      <div class="price-line"><span class="from">Pizza grande a partir de</span><span class="price">R$ 36,99</span><span class="size">35 cm</span></div>
+      <div class="cta-row">
+        <a class="btn" href="#pedido">🍕 Montar meu pedido</a>
+        <a class="btn ghost" href="#cardapio">Ver o cardápio</a>
+      </div>
+      <div class="hero-facts">
+        <span class="fact">🕖 19h às 01h <span>· 1ª semana, seg a dom</span></span>
+        <span class="fact">📍 Parnamirim/RN <span>· delivery</span></span>
+        <span class="fact">📸 @queropizzadelivery_</span>
+      </div>
+    </div>
+    <div class="pizza-stage" aria-hidden="true">
+      <span class="steam">♨️</span>
+      <div class="pizza">
+        <span class="cheese" style="width:26%;height:26%;top:18%;left:16%"></span>
+        <span class="cheese" style="width:22%;height:22%;bottom:16%;right:18%"></span>
+        <span class="cheese" style="width:18%;height:18%;top:52%;left:44%"></span>
+        <span class="pep" style="top:16%;left:38%"></span>
+        <span class="pep" style="top:34%;left:14%"></span>
+        <span class="pep" style="top:36%;right:13%"></span>
+        <span class="pep" style="bottom:15%;left:30%"></span>
+        <span class="pep" style="bottom:18%;right:28%"></span>
+        <span class="pep" style="top:52%;left:46%"></span>
+        <span class="basil-leaf" style="top:26%;left:62%;transform:rotate(30deg)"></span>
+        <span class="basil-leaf" style="top:58%;left:22%;transform:rotate(-40deg)"></span>
+        <span class="basil-leaf" style="bottom:26%;left:56%;transform:rotate(70deg)"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="wrap">
+    <div>🎉 Inauguração 04/01<small>Segunda-feira, a partir das 19h</small></div>
+    <div>🍕 Pizza grande 35 cm<small>A partir de R$ 36,99</small></div>
+    <div>🕖 19h às 01h<small>Primeira semana: segunda a domingo</small></div>
+    <div>💬 (84) 99650-8397<small>Pedidos pelo WhatsApp</small></div>
+  </div>
+</div>
+
+<section id="cardapio">
+  <div class="wrap">
+    <span class="kicker">Cardápio de abertura</span>
+    <h2>Pizza grande, preço que <span class="hl">cabe na fome</span></h2>
+    <p class="sub">Para a inauguração, o destaque é um só e é grande: pizza de 35 cm a partir de R$ 36,99. Escolha a quantidade, monte o pedido abaixo e envie direto para o nosso WhatsApp.</p>
+
+    <div class="menu-list">
+      <div class="menu-head"><b>🍕 Pizzas</b><span>Grande · 35 cm</span></div>
+      <div class="item">
+        <span class="thumb">🍕</span>
+        <div class="info">
+          <h3>Pizza Grande 35 cm</h3>
+          <p>A estrela da inauguração: tamanho família, massa macia por dentro e dourada por fora, recheio generoso do centro até a borda.</p>
+          <span class="tag hot">🔥 Destaque da inauguração</span> <span class="tag">Sabor a escolher no pedido</span>
+        </div>
+        <div class="pr"><small>a partir de</small><b>R$ 36,99</b>
+          <div class="qty"><button type="button" onclick="chg(-1)" aria-label="Diminuir">−</button><b id="qtd">1</b><button type="button" onclick="chg(1)" aria-label="Aumentar">+</button></div>
+        </div>
+      </div>
+      <div class="item">
+        <span class="thumb">🌶️</span>
+        <div class="info">
+          <h3>Clássica de pepperoni</h3>
+          <p>A pizza da foto de inauguração: pepperoni dourado, queijo derretido e folhas de manjericão fresco.</p>
+          <span class="tag">Já apareceu nas prévias</span>
+        </div>
+        <div class="pr"><small>na grande, a partir de</small><b>R$ 36,99</b></div>
+      </div>
+      <div class="item">
+        <span class="thumb">🥩</span>
+        <div class="info">
+          <h3>Carne desfiada com molho branco</h3>
+          <p>Metade caprichada das prévias: carne desfiada coberta com rede de molho branco sobre o queijo.</p>
+          <span class="tag">Já apareceu nas prévias</span>
+        </div>
+        <div class="pr"><small>na grande, a partir de</small><b>R$ 36,99</b></div>
+      </div>
+      <div class="item">
+        <span class="thumb">🍌</span>
+        <div class="info">
+          <h3>Doce de banana com queijo</h3>
+          <p>A outra metade das prévias: banana fatiada com queijo derretido, para fechar a noite com doce.</p>
+          <span class="tag">Já apareceu nas prévias</span>
+        </div>
+        <div class="pr"><small>na grande, a partir de</small><b>R$ 36,99</b></div>
+      </div>
+      <div class="item">
+        <span class="thumb">🫒</span>
+        <div class="info">
+          <h3>Estilo portuguesa</h3>
+          <p>Presunto, milho, ervilha, ovo cozido, cebola, pimentão verde e azeitonas, como na prévia publicada.</p>
+          <span class="tag">Já apareceu nas prévias</span>
+        </div>
+        <div class="pr"><small>na grande, a partir de</small><b>R$ 36,99</b></div>
+      </div>
+    </div>
+    <p class="note">💡 Os sabores acima são os que já apareceram nas fotos de prévia do nosso Instagram <strong>@queropizzadelivery_</strong>. O cardápio completo, com todos os sabores e valores finais, é confirmado no WhatsApp na hora do pedido. O valor da pizza grande é <strong>a partir de R$ 36,99</strong> e pode variar conforme o sabor escolhido.</p>
+  </div>
+</section>
+
+<section class="alt" id="como-pedir">
+  <div class="wrap">
+    <span class="kicker">Como pedir</span>
+    <h2>Do clique ao forno em <span class="hl">3 passos</span></h2>
+    <div class="grid3">
+      <div class="card"><div class="step-num">01</div><h3>Monte o pedido</h3><p>Escolha a quantidade de pizzas grandes e conte no formulário o sabor que você quer, do seu jeito.</p></div>
+      <div class="card"><div class="step-num">02</div><h3>Envie pelo WhatsApp</h3><p>O botão abre a conversa com a Quero Pizza já com o pedido organizado. É só conferir e enviar.</p></div>
+      <div class="card"><div class="step-num">03</div><h3>A gente confirma</h3><p>Confirmamos sabor, valor final e entrega na conversa. Na primeira semana, das 19h à 01h, de segunda a domingo.</p></div>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="ico" style="background:#ffe9d2">🔥</div><h3>Saiu do forno, saiu pra entrega</h3><p>Pizza montada na hora do pedido, para chegar quente e com o queijo puxando na sua casa em Parnamirim.</p></div>
+      <div class="card"><div class="ico" style="background:#e7f4ec">🌿</div><h3>Ingrediente fresco</h3><p>Tomate, manjericão e temperos frescos aparecem nas nossas prévias porque fazem parte da receita, não só da foto.</p></div>
+      <div class="card"><div class="ico" style="background:#fff0da">💬</div><h3>Pedido sem cadastro</h3><p>Nada de baixar aplicativo nem criar conta: você pede direto no WhatsApp (84) 99650-8397 e fala com a gente.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="pedido">
+  <div class="wrap">
+    <span class="kicker">Fazer pedido</span>
+    <h2>Garanta a sua na <span class="hl">noite de inauguração</span></h2>
+    <p class="sub">Preencha o que quiser e envie: o pedido chega organizado no nosso WhatsApp. Nenhum campo trava o envio.</p>
+    <div class="order-grid">
+      <div>
+        <div class="big-info">
+          <div class="row"><span class="ico">🎉</span><div><b>Inauguração: segunda, 04 de janeiro</b><span>A partir das 19h, em Parnamirim/RN</span></div></div>
+          <div class="row"><span class="ico">🕖</span><div><b>19h às 01h</b><span>Primeira semana: de segunda a domingo</span></div></div>
+          <div class="row"><span class="ico">🍕</span><div><b>Pizza grande 35 cm</b><span>A partir de R$ 36,99</span></div></div>
+          <div class="row"><span class="ico">💬</span><div><b>(84) 99650-8397</b><span>WhatsApp de pedidos</span></div></div>
+          <div class="row"><span class="ico">📸</span><div><b>@queropizzadelivery_</b><span>Acompanhe as prévias no Instagram</span></div></div>
+        </div>
+      </div>
+      <form id="orderForm">
+        <div class="frow">
+          <div class="field"><label for="nome">Seu nome</label><input id="nome" type="text" placeholder="Como podemos te chamar?"></div>
+          <div class="field"><label for="sabor">Sabor da pizza</label><input id="sabor" type="text" placeholder="Ex.: pepperoni, meio a meio..."></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="quantidade">Quantidade de pizzas grandes</label>
+            <select id="quantidade"><option value="1">1 pizza grande</option><option value="2">2 pizzas grandes</option><option value="3">3 pizzas grandes</option><option value="4">4 pizzas grandes</option><option value="5">5 ou mais</option></select></div>
+          <div class="field"><label for="pagamento">Forma de pagamento</label>
+            <select id="pagamento"><option value="">A combinar</option><option>Pix</option><option>Cartão</option><option>Dinheiro</option></select></div>
+        </div>
+        <div class="field"><label for="endereco">Endereço de entrega</label><input id="endereco" type="text" placeholder="Rua, número, bairro, ponto de referência"></div>
+        <div class="field"><label for="obs">Observações</label><textarea id="obs" placeholder="Sem cebola, borda recheada, troco para..., entregar às 20h..."></textarea></div>
+        <div class="summary"><span id="sumText">1 × Pizza Grande 35 cm</span><span>a partir de <b id="sumPrice">R$ 36,99</b></span></div>
+        <button class="btn green" type="submit">💬 Enviar pedido no WhatsApp</button>
+        <p class="form-note">O valor final é confirmado na conversa, conforme o sabor escolhido.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="duvidas">
+  <div class="wrap">
+    <span class="kicker">Dúvidas</span>
+    <h2>Antes da <span class="hl">primeira fatia</span></h2>
+    <details><summary>Quando a Quero Pizza Delivery inaugura?</summary><p>Na segunda-feira, 04 de janeiro, a partir das 19h, em Parnamirim/RN. Na primeira semana funcionamos de segunda a domingo, das 19h à 01h.</p></details>
+    <details><summary>Quanto custa a pizza grande?</summary><p>A pizza grande de 35 cm sai a partir de R$ 36,99. O valor final depende do sabor escolhido e é confirmado no WhatsApp antes de fechar o pedido.</p></details>
+    <details><summary>Quais sabores vão ter?</summary><p>Nas prévias do Instagram já apareceram pepperoni com manjericão, carne desfiada com molho branco, doce de banana com queijo e uma estilo portuguesa. O cardápio completo é apresentado no WhatsApp (84) 99650-8397.</p></details>
+    <details><summary>Como faço meu pedido?</summary><p>Monte o pedido no formulário desta página ou chame direto no WhatsApp (84) 99650-8397. Sem cadastro, sem aplicativo: a conversa já chega com tudo organizado.</p></details>
+    <details><summary>Onde acompanho as novidades?</summary><p>No Instagram @queropizzadelivery_, onde publicamos as prévias, a contagem para a inauguração e as novidades do cardápio.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#inicio"><span class="mark">🍕</span><span><b style="color:#fff">Quero Pizza</b><small>Delivery · Parnamirim</small></span></a>
+        <p style="margin-top:14px;max-width:340px">Algo delicioso está chegando em Parnamirim/RN. Inauguração segunda, 04 de janeiro, a partir das 19h.</p>
+      </div>
+      <div><h4>Navegue</h4><a href="#cardapio">Cardápio</a><a href="#como-pedir">Como pedir</a><a href="#pedido">Fazer pedido</a><a href="#duvidas">Dúvidas</a></div>
+      <div><h4>Peça e acompanhe</h4>
+        <a href="https://wa.me/5584996508397?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Quero%20Pizza%20Delivery." target="_blank" rel="noopener">💬 WhatsApp (84) 99650-8397</a>
+        <a href="https://www.instagram.com/queropizzadelivery_/" target="_blank" rel="noopener">📸 @queropizzadelivery_</a>
+        <a href="#pedido">🕖 19h às 01h · 1ª semana seg a dom</a>
+      </div>
+    </div>
+    <div class="foot-bottom">Quero Pizza Delivery · Parnamirim/RN · Pizza grande 35 cm a partir de R$ 36,99 · Inauguração 04/01 a partir das 19h</div>
+  </div>
+</footer>
+
+<div class="cart-bar" id="cartBar"><span id="cartText">1 × Pizza Grande</span><b id="cartPrice">a partir de R$ 36,99</b><a href="#pedido">Finalizar →</a></div>
+<a class="wa-float" href="https://wa.me/5584996508397?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20na%20Quero%20Pizza%20Delivery." target="_blank" rel="noopener">💬 Pedir agora</a>
+
+<script>
+var BASE=36.99, q=1;
+function fmt(v){return 'R$ '+v.toFixed(2).replace('.',',');}
+function render(){
+  document.getElementById('qtd').textContent=q;
+  document.getElementById('quantidade').value=String(Math.min(q,5));
+  document.getElementById('sumText').textContent=q+' × Pizza Grande 35 cm';
+  document.getElementById('sumPrice').textContent=fmt(BASE*q);
+  document.getElementById('cartText').textContent=q+' × Pizza Grande 35 cm';
+  document.getElementById('cartPrice').textContent='a partir de '+fmt(BASE*q);
+  document.getElementById('cartBar').classList.add('show');
+}
+function chg(d){q=Math.max(1,Math.min(20,q+d));render();}
+document.getElementById('quantidade').addEventListener('change',function(){q=parseInt(this.value,10)||1;render();});
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('nome').value.trim();
+  var sabor=document.getElementById('sabor').value.trim();
+  var pag=document.getElementById('pagamento').value;
+  var end=document.getElementById('endereco').value.trim();
+  var obs=document.getElementById('obs').value.trim();
+  var lines=['Olá! Quero fazer um pedido na Quero Pizza Delivery 🍕',''];
+  if(nome)lines.push('Nome: '+nome);
+  lines.push('Pedido: '+q+' × Pizza Grande 35 cm (a partir de '+fmt(BASE*q)+')');
+  if(sabor)lines.push('Sabor: '+sabor);
+  if(end)lines.push('Endereço de entrega: '+end);
+  if(pag)lines.push('Pagamento: '+pag);
+  if(obs)lines.push('Observações: '+obs);
+  window.open('https://wa.me/5584996508397?text='+encodeURIComponent(lines.join('\n')),'_blank');
+});
+</script>
+</body>
+</html>
